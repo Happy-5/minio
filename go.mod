@@ -89,7 +89,7 @@ require (
 	go.uber.org/zap v1.27.0
 	goftp.io/server/v2 v2.0.1
 	golang.org/x/crypto v0.53.0
-	golang.org/x/oauth2 v0.24.0
+	golang.org/x/oauth2 v0.27.0
 	golang.org/x/sync v0.21.0
 	golang.org/x/sys v0.48.0
 	golang.org/x/term v0.44.0
